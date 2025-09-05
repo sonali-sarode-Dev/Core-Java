@@ -1,0 +1,13 @@
+package Operators;
+
+public class Increment {
+
+	public static void main(String[] args) {
+		int age = 10;
+		age++;
+		++age;
+		System.out.println(age+(age++)+(++age)+age);
+                      //12+14+14
+	}
+
+}

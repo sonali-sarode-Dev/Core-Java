@@ -1,0 +1,14 @@
+package Datatypes;
+
+public class Casting {
+
+	public static void main(String[] args) {
+		double d = 12.45;
+		System.out.println(d);
+		int i = (int)d;
+		System.out.println(i);
+		
+
+	}
+
+}

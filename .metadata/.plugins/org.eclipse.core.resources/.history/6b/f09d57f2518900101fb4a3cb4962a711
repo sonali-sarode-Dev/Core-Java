@@ -1,0 +1,14 @@
+package Operators;
+
+public class Arithmetic {
+
+	public static void main(String[] args) {
+		//PLUS Increment= pre and post
+		
+		int age= 10;
+		age++;
+		System.out.println(age);
+
+	}
+
+}

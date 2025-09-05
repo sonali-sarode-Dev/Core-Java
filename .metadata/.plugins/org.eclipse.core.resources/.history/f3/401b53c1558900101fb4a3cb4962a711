@@ -1,0 +1,15 @@
+package Operators;
+
+public class Decrement {
+
+	public static void main(String[] args) {
+		// pre and post decrement
+		
+		int age = 10;
+		age--;  //post
+		--age;  //Pre
+		System.out.println(age+(--age)+(age--)+age);
+                  // 8+8-7+6+6
+	}
+
+}
